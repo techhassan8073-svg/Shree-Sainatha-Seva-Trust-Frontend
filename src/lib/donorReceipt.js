@@ -113,7 +113,7 @@ export async function downloadDonorReceipt(d) {
   ctx.fillText('ಶ್ರೀ ಸಾಯಿನಾಥ ಸೇವಾ ಟ್ರಸ್ಟ್', cx, 354);
   ctx.fillStyle = 'rgba(255,255,255,0.85)';
   ctx.font = `400 20px ${SANS}`;
-  ctx.fillText('Near Times School, Shree Raam Nagar, Sathyamangala, Hassan – 573201', cx, 396);
+  ctx.fillText('Near Times School, Sri Sairam Nagara, Sathyamangala, Hassan – 573201', cx, 396);
   ctx.fillText(`Phone: ${site.phones.map((p) => `+91 ${p}`).join('  /  ')}${site.email ? `   ·   ${site.email}` : ''}`, cx, 420);
 
   // Title

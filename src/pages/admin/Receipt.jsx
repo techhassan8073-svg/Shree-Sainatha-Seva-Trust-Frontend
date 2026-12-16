@@ -32,7 +32,7 @@ export default function Receipt() {
           <div>
             <h1>Shree Sainatha Seva Trust</h1>
             <p>ಶ್ರೀ ಸಾಯಿನಾಥ ಸೇವಾ ಟ್ರಸ್ಟ್</p>
-            <p className="small">Near Times School, Shree Raam Nagar, Sathyamangala, Hassan – 573201 · {site.phones.map((p) => `+91 ${p}`).join(' / ')}{site.email ? ` · ${site.email}` : ''}</p>
+            <p className="small">Near Times School, Sri Sairam Nagara, Sathyamangala, Hassan – 573201 · {site.phones.map((p) => `+91 ${p}`).join(' / ')}{site.email ? ` · ${site.email}` : ''}</p>
           </div>
         </header>
         <h2 className="receipt__title">Donation Receipt</h2>

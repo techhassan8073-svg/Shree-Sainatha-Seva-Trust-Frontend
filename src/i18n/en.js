@@ -128,7 +128,7 @@ const en = {
     eyebrow: 'Visit & reach us',
     title: 'Where the temple will rise',
     addressTitle: 'Address',
-    address: ['Near Times School, Shree Raam Nagar,', 'Sathyamangala, Hassan – 573201', 'Karnataka'],
+    address: ['Near Times School, Sri Sairam Nagara,', 'Sathyamangala, Hassan – 573201', 'Karnataka'],
     phoneTitle: 'Call us',
     emailTitle: 'Email us',
     whatsapp: 'Chat on WhatsApp',

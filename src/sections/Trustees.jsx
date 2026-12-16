@@ -24,7 +24,8 @@ function TrusteeModal({ m, onClose }) {
   const { t, lang } = useLang();
   const d = t.trustees.details;
   const name = pick(m, 'name', lang);
-  const about = pick(m, 'about', lang);
+  const about = [].concat(pick(m, 'about', lang) || []).filter(Boolean);
+  const tagline = pick(m, 'tagline', lang);
 
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose();
@@ -59,10 +60,10 @@ function TrusteeModal({ m, onClose }) {
           <Avatar m={m} name={name} size="lg" />
           <h3>{name}</h3>
           <p className="trustee__role">{t.trustees.roles[m.role] || m.role}</p>
+          {tagline && <p className="tmodal__tagline">{tagline}</p>}
         </div>
 
         <div className="tmodal__body">
-          {about && <p className="tmodal__about">{about}</p>}
           {rows.length > 0 && (
             <dl className="tmodal__rows">
               {rows.map(([Icon, label, value]) => (
@@ -73,7 +74,12 @@ function TrusteeModal({ m, onClose }) {
               ))}
             </dl>
           )}
-          {!about && rows.length <= 1 && <p className="muted small tmodal__pending">{t.trustees.pending}</p>}
+          {about.length > 0 && (
+            <div className="tmodal__about">
+              {about.map((para, i) => <p key={i}>{para}</p>)}
+            </div>
+          )}
+          {about.length === 0 && rows.length <= 1 && <p className="muted small tmodal__pending">{t.trustees.pending}</p>}
         </div>
 
         {m.phone && (
@@ -112,6 +118,7 @@ export default function Trustees() {
                   <Avatar m={m} name={name} />
                   <h3>{name}</h3>
                   <p className="trustee__role">{t.trustees.roles[m.role] || m.role}</p>
+                  {pick(m, 'tagline', lang) && <p className="trustee__tagline">{pick(m, 'tagline', lang)}</p>}
                   {m.phone && <span className="trustee__phone"><Phone size={14} /> +91 {m.phone}</span>}
                   <span className="trustee__more">{t.trustees.view} <ChevronRight size={16} /></span>
                 </motion.button>
