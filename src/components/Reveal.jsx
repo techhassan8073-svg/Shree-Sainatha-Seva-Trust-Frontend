@@ -1,0 +1,19 @@
+import { motion, useReducedMotion } from 'framer-motion';
+
+// Fades & lifts children into view once when scrolled to.
+export default function Reveal({ children, delay = 0, y = 32, x = 0, as = 'div', className, ...rest }) {
+  const reduce = useReducedMotion();
+  const Comp = motion[as] || motion.div;
+  return (
+    <Comp
+      className={className}
+      initial={reduce ? false : { opacity: 0, y, x }}
+      whileInView={{ opacity: 1, y: 0, x: 0 }}
+      viewport={{ once: true, margin: '-60px' }}
+      transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
+      {...rest}
+    >
+      {children}
+    </Comp>
+  );
+}
