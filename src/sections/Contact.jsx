@@ -10,6 +10,16 @@ export default function Contact() {
     <section className="section contact" id="contact">
       <div className="container">
         <SectionHeading eyebrow={t.contact.eyebrow} title={t.contact.title} />
+        <Reveal className="landmark">
+          <figure className="landmark__figure">
+            <img src="/images/sairam-nagara-arch.jpg" alt={t.contact.landmarkTitle} loading="lazy" />
+            <figcaption className="landmark__caption">
+              <span className="landmark__tag"><MapPin size={14} /> {t.contact.landmarkTag}</span>
+              <h3>{t.contact.landmarkTitle}</h3>
+              <p>{t.contact.landmarkText}</p>
+            </figcaption>
+          </figure>
+        </Reveal>
         <div className="contact__grid">
           <Reveal className="contact__map" x={-40} y={0}>
             <iframe title="Map" src={mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />

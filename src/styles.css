@@ -950,3 +950,23 @@ html[lang='kn'] .tmodal__about p:first-child::first-letter { font-size: inherit;
   .tmodal__body { padding: 1rem 1.2rem 0.4rem; }
 }
 html[lang='kn'] .tmodal__tagline, html[lang='kn'] .trustee__tagline { font-style: normal; }
+/* Landmark photo — Sri Sairam Nagara entrance arch */
+.landmark { margin-bottom: 1.5rem; }
+.landmark__figure { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; border: 6px solid #fff; box-shadow: var(--shadow);
+  aspect-ratio: 16 / 7; background: var(--sand-deep); }
+.landmark__figure img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; transform: scale(1.02);
+  transition: transform 6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.landmark__figure:hover img { transform: scale(1.08); }
+.landmark__caption { position: absolute; inset: auto 0 0 0; padding: 3.5rem 2rem 1.6rem; color: #fff;
+  background: linear-gradient(180deg, transparent, rgba(29, 4, 8, 0.55) 35%, rgba(29, 4, 8, 0.88)); }
+.landmark__tag { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; background: var(--gold-grad); color: var(--maroon-900); }
+.landmark__caption h3 { margin: 0.6rem 0 0.2rem; font-size: clamp(1.4rem, 2.6vw, 2rem); color: var(--gold-light); }
+.landmark__caption p { margin: 0; max-width: 60ch; opacity: 0.9; }
+html[lang='kn'] .landmark__tag { text-transform: none; letter-spacing: 0; }
+@media (max-width: 700px) {
+  .landmark__figure { aspect-ratio: auto; background: var(--maroon-grad); }
+  .landmark__figure img { display: block; height: auto; aspect-ratio: 4 / 3; object-position: center 40%; }
+  .landmark__caption { position: static; padding: 1.1rem 1.1rem 1.2rem; background: var(--maroon-grad); }
+  .landmark__caption p { font-size: 0.92rem; }
+}

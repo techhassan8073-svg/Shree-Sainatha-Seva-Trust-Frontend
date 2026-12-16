@@ -127,6 +127,9 @@ const en = {
   contact: {
     eyebrow: 'Visit & reach us',
     title: 'Where the temple will rise',
+    landmarkTag: 'Landmark',
+    landmarkTitle: 'The entrance to Sri Sairam Nagara',
+    landmarkText: 'Near Times School, Sathyamangala, Hassan. Look for this arch when you come to visit the temple site.',
     addressTitle: 'Address',
     address: ['Near Times School, Sri Sairam Nagara,', 'Sathyamangala, Hassan – 573201', 'Karnataka'],
     phoneTitle: 'Call us',
