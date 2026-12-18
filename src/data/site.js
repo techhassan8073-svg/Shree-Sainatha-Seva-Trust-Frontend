@@ -76,14 +76,43 @@ export const site = {
     },
     {
       role: 'secretary',
-      nameEn: 'Trustee Name', nameKn: 'ಟ್ರಸ್ಟಿ ಹೆಸರು',
-      photo: '',
+      nameEn: 'Sri Bharath H. K.', nameKn: 'ಶ್ರೀ ಭರತ್ ಹೆಚ್. ಕೆ.',
+      taglineEn: 'A versatile personality of professionalism, service and social commitment',
+      taglineKn: 'ವೃತ್ತಿಪರತೆ, ಸೇವೆ ಮತ್ತು ಸಾಮಾಜಿಕ ಬದ್ಧತೆಯ ಬಹುಮುಖ ವ್ಯಕ್ತಿತ್ವ',
+      photo: '/images/trustees/secretary.jpg',
       phone: '9164020996',
       email: '',
       placeEn: '', placeKn: '',
-      occupationEn: '', occupationKn: '',
+      occupationEn: 'Founder, Siri Construction & Developers · Bank valuer · Social worker',
+      occupationKn: 'ಸಂಸ್ಥಾಪಕರು, ಸಿರಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ ಅಂಡ್ ಡೆವಲಪರ್ಸ್ · ಬ್ಯಾಂಕ್ ಮೌಲ್ಯಮಾಪಕರು · ಸಮಾಜ ಸೇವಕರು',
       since: '',
-      aboutEn: '', aboutKn: '',
+      // A paragraph is a string; a { heading, items } block shows a titled bullet list.
+      aboutEn: [
+        'Sri Bharath H. K. has made a distinctive mark in construction, architecture and social service — a dynamic personality who combines professional excellence with genuine concern for people. Through Siri Construction & Developers, founded in 2015, he leads a prominent architecture and construction firm, and he also serves as an authorised valuer for several reputed banks.',
+        'With the noble aim of using professional success for the good of society, he plays a key role as Secretary of Shree Sainatha Seva Trust — in its administration, transparent management, and the successful implementation of its religious and service projects.',
+        {
+          heading: 'Key services and responsibilities',
+          items: [
+            ['Organisational leadership', 'As Secretary of Shree Sainatha Seva Trust — administrative responsibility, conducting meetings and carrying out seva programmes.'],
+            ['Social and educational service', 'As a trustee of Roots to Wings Trust (R.), actively involved in social welfare and development work.'],
+            ['Humanitarian service', 'As an active member of Lions Club, Rayarakoppalu, continuously involved in local public-welfare and service activities.'],
+            ['Construction and professional service', 'Quality construction through Siri Construction & Developers, and accurate property valuation for the banking sector.'],
+          ],
+        },
+      ],
+      aboutKn: [
+        'ನಿರ್ಮಾಣ, ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಸಮಾಜ ಸೇವಾ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ತಮ್ಮದೇ ಆದ ವಿಶಿಷ್ಟ ಛಾಪು ಮೂಡಿಸಿರುವ ಶ್ರೀ ಭರತ್ ಹೆಚ್. ಕೆ. ಅವರು, ವೃತ್ತಿಪರ ದಕ್ಷತೆ ಮತ್ತು ಜನಪರ ಕಾಳಜಿಯನ್ನು ಮೈಗೂಡಿಸಿಕೊಂಡಿರುವ ಕ್ರಿಯಾಶೀಲ ವ್ಯಕ್ತಿತ್ವದವರು. 2015ರಲ್ಲಿ ಸ್ಥಾಪನೆಯಾದ ‘ಸಿರಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ ಅಂಡ್ ಡೆವಲಪರ್ಸ್’ ಸಂಸ್ಥೆಯ ಮೂಲಕ ಪ್ರಮುಖ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ನಿರ್ಮಾಣ ಸಂಸ್ಥೆಯನ್ನು ಮುನ್ನಡೆಸುತ್ತಿರುವ ಇವರು, ವಿವಿಧ ಪ್ರತಿಷ್ಠಿತ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಅಧಿಕೃತ ಮೌಲ್ಯಮಾಪಕರಾಗಿಯೂ (Valuer) ವಿಶ್ವಾಸಾರ್ಹ ಸೇವೆ ಸಲ್ಲಿಸುತ್ತಿದ್ದಾರೆ.',
+        'ವೃತ್ತಿಜೀವನದ ಯಶಸ್ಸನ್ನು ಸಮಾಜದ ಒಳಿತಿಗೆ ಪೂರಕವಾಗಿ ಬಳಸಿಕೊಳ್ಳಬೇಕೆಂಬ ಉದಾತ್ತ ಆಶಯದೊಂದಿಗೆ, ಶ್ರೀ ಸಾಯಿನಾಥ ಸೇವಾ ಟ್ರಸ್ಟ್‌ನ ಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಸಂಸ್ಥೆಯ ಆಡಳಿತ, ಪಾರದರ್ಶಕ ನಿರ್ವಹಣೆ ಹಾಗೂ ಧಾರ್ಮಿಕ ಮತ್ತು ಸೇವಾ ಯೋಜನೆಗಳ ಯಶಸ್ವಿ ಅನುಷ್ಠಾನದಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತಿದ್ದಾರೆ.',
+        {
+          heading: 'ಪ್ರಮುಖ ಸೇವೆ ಮತ್ತು ಜವಾಬ್ದಾರಿಗಳು',
+          items: [
+            ['ಸಂಘಟನಾತ್ಮಕ ನಾಯಕತ್ವ', 'ಶ್ರೀ ಸಾಯಿನಾಥ ಸೇವಾ ಟ್ರಸ್ಟ್‌ನ ಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಆಡಳಿತಾತ್ಮಕ ಜವಾಬ್ದಾರಿ, ಸಭೆಗಳ ನಿರ್ವಹಣೆ ಮತ್ತು ಸೇವಾ ಕಾರ್ಯಕ್ರಮಗಳ ಸಮರ್ಪಕ ಜಾರಿ.'],
+            ['ಸಾಮಾಜಿಕ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಸೇವೆ', 'ರೂಟ್ಸ್ ಟು ವಿಂಗ್ಸ್ ಟ್ರಸ್ಟ್ (ರಿ.) (Roots to Wings Trust) ನ ಟ್ರಸ್ಟಿಯಾಗಿ ಸಮಾಜದ ಏಳಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಪರ ಕಾರ್ಯಗಳಲ್ಲಿ ಸಕ್ರಿಯ ಭಾಗಿ.'],
+            ['ಮಾನವೀಯ ಸೇವಾ ಕೈಂಕರ್ಯ', 'ಲಯನ್ಸ್ ಕ್ಲಬ್, ರಾಯರಕೊಪ್ಪಲು (Lions Club Rayarakoppalu) ಇದರ ಸಕ್ರಿಯ ಸದಸ್ಯರಾಗಿ ಸ್ಥಳೀಯ ಜನೋಪಯೋಗಿ ಕಾರ್ಯಗಳು ಹಾಗೂ ಸೇವಾ ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ನಿರಂತರ ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆ.'],
+            ['ನಿರ್ಮಾಣ ಮತ್ತು ವೃತ್ತಿಪರ ಸೇವೆ', 'ಸಿರಿ ಕನ್ಸ್ಟ್ರಕ್ಷನ್ ಅಂಡ್ ಡೆವಲಪರ್ಸ್ ಮೂಲಕ ಗುಣಮಟ್ಟದ ನಿರ್ಮಾಣ ಸೇವೆ ಹಾಗೂ ಬ್ಯಾಂಕಿಂಗ್ ಕ್ಷೇತ್ರಕ್ಕೆ ನಿಖರ ಆಸ್ತಿ ಮೌಲ್ಯಮಾಪನ ಸೇವೆ.'],
+          ],
+        },
+      ],
     },
   ],
 

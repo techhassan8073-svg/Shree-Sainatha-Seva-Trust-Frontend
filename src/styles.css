@@ -970,3 +970,18 @@ html[lang='kn'] .landmark__tag { text-transform: none; letter-spacing: 0; }
   .landmark__caption { position: static; padding: 1.1rem 1.1rem 1.2rem; background: var(--maroon-grad); }
   .landmark__caption p { font-size: 0.92rem; }
 }
+.tmodal__list { margin: 1.2rem 0 0.9rem; padding: 1.1rem 1.2rem; border-radius: 16px; background: var(--sand); border: 1px solid var(--sand-deep); }
+.tmodal__list h4 { margin: 0 0 0.7rem; font-family: var(--f-display); font-size: 1.15rem; color: var(--maroon-800); }
+.tmodal__list ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.tmodal__list li { position: relative; padding-left: 1.4rem; line-height: 1.65; }
+.tmodal__list li::before { content: ''; position: absolute; left: 0.15rem; top: 0.6em; width: 0.5rem; height: 0.5rem; transform: rotate(45deg);
+  background: var(--gold-grad); border-radius: 2px; }
+.tmodal__list strong { color: var(--maroon); }
+/* Keep both trustee taglines on two even lines so the cards line up */
+.trustees__grid { grid-template-columns: repeat(auto-fit, minmax(260px, 420px)); }
+.trustee__tagline { max-width: none; font-size: 0.98rem; text-wrap: balance; min-height: calc(2 * 1.45em); }
+html[lang='kn'] .trustee__tagline { max-width: 19em; margin-left: auto; margin-right: auto; line-height: 1.6; min-height: calc(2 * 1.6em); }
+@media (max-width: 480px) {
+  button.trustee { padding-left: 1rem; padding-right: 1rem; }
+  .trustee__tagline { font-size: 0.86rem; }
+}

@@ -51,6 +51,18 @@ function wrap(ctx, text, x, y, maxWidth, lineHeight) {
   return y + lineHeight;
 }
 
+// Draws one line centred on cx without relying on textAlign = 'center' (iOS Safari
+// mis-centres lines that mix scripts, e.g. ॐ + English). Shrinks the font if too wide.
+function centerLine(ctx, text, cx, y, font, size, maxWidth) {
+  let px = size;
+  ctx.font = font(px);
+  while (ctx.measureText(text).width > maxWidth && px > 12) { px -= 1; ctx.font = font(px); }
+  const prev = ctx.textAlign;
+  ctx.textAlign = 'left';
+  ctx.fillText(text, cx - ctx.measureText(text).width / 2, y);
+  ctx.textAlign = prev;
+}
+
 function roundRect(ctx, x, y, w, h, r) {
   ctx.beginPath();
   ctx.moveTo(x + r, y);
@@ -152,8 +164,8 @@ export async function downloadDonorReceipt(d) {
   ctx.fillText('AMOUNT', cx, 775);
   ctx.fillStyle = C.maroon; ctx.font = `700 64px ${SERIF}`;
   ctx.fillText(inr(d.amount, { maximumFractionDigits: 2 }), cx, 840);
-  ctx.fillStyle = C.ink; ctx.font = `400 22px ${SANS}`;
-  ctx.fillText(`Rupees ${toWords(d.amount)} only`, cx, 878);
+  ctx.fillStyle = C.ink;
+  centerLine(ctx, `Rupees ${toWords(d.amount)} only`, cx, 878, (px) => `400 ${px}px ${SANS}`, 22, W - 300);
 
   // Details table
   const rows = [
@@ -191,10 +203,10 @@ export async function downloadDonorReceipt(d) {
 
   // Blessing + footer
   ctx.textAlign = 'center';
-  ctx.fillStyle = C.maroon; ctx.font = `italic 600 34px ${SERIF}`;
-  ctx.fillText('ॐ Sai Ram — May Baba bless you and your family', cx, H - 150);
-  ctx.fillStyle = C.soft; ctx.font = `400 18px ${SANS}`;
-  ctx.fillText('Computer-generated receipt. No signature required.', cx, H - 105);
+  ctx.fillStyle = C.maroon;
+  centerLine(ctx, 'ॐ Sai Ram — May Baba bless you and your family', cx, H - 150, (px) => `italic 600 ${px}px ${SERIF}`, 34, W - 260);
+  ctx.fillStyle = C.soft;
+  centerLine(ctx, 'Computer-generated receipt. No signature required.', cx, H - 105, (px) => `400 ${px}px ${SANS}`, 18, W - 260);
 
   const blob = await new Promise((res) => canvas.toBlob(res, 'image/png'));
   const url = URL.createObjectURL(blob);

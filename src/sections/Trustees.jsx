@@ -76,7 +76,16 @@ function TrusteeModal({ m, onClose }) {
           )}
           {about.length > 0 && (
             <div className="tmodal__about">
-              {about.map((para, i) => <p key={i}>{para}</p>)}
+              {about.map((block, i) => (typeof block === 'string' ? <p key={i}>{block}</p> : (
+                <div key={i} className="tmodal__list">
+                  {block.heading && <h4>{block.heading}</h4>}
+                  <ul>
+                    {block.items.map(([title, text]) => (
+                      <li key={title}>{title && <strong>{title}: </strong>}{text}</li>
+                    ))}
+                  </ul>
+                </div>
+              )))}
             </div>
           )}
           {about.length === 0 && rows.length <= 1 && <p className="muted small tmodal__pending">{t.trustees.pending}</p>}
