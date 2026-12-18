@@ -16,7 +16,7 @@ const PURPOSES = ['temple_construction', 'annadanam', 'general', 'seva', 'other'
 const empty = {
   amount: 1001, customAmount: '', purpose: 'temple_construction',
   fullName: '', phone: '', email: '', city: '', address: '', pan: '', message: '',
-  isAnonymous: false, paymentRef: '', website: '',
+  paymentRef: '', website: '',
 };
 
 const isMobile = () => /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -169,7 +169,7 @@ export default function Donate() {
       const res = await api.createDonation({
         fullName: form.fullName, phone: form.phone, email: form.email, city: form.city, address: form.address,
         pan: form.pan, amount, purpose: form.purpose, message: form.message, paymentRef: form.paymentRef,
-        isAnonymous: form.isAnonymous, website: form.website,
+        website: form.website,
       });
       // Keep what the donor entered so the receipt can show it.
       setResult({
@@ -315,11 +315,6 @@ export default function Donate() {
                           <textarea rows={3} value={form.message} onChange={set('message')} maxLength={1000} />
                         </Field>
                       </div>
-                      <label className="check">
-                        <input type="checkbox" checked={form.isAnonymous} onChange={set('isAnonymous')} />
-                        <span className="check__box"><Check size={12} /></span>
-                        {d.fields.anonymous}
-                      </label>
                     </motion.div>
                   )}
 

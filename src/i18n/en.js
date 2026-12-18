@@ -171,7 +171,6 @@ const en = {
       address: 'Address (optional)',
       pan: 'PAN (optional, for receipt)',
       message: 'Prayer or message (optional)',
-      anonymous: 'Don’t show my name on the wall of gratitude',
       paymentRef: 'UPI transaction ID / UTR',
       paymentRefHelp: 'The 12-digit number shown in your UPI app after paying. It helps the trust match your payment.',
     },

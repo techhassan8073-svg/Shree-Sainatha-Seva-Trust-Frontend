@@ -36,7 +36,6 @@ function DonationDrawer({ donation, onClose, onChanged, onDeleted }) {
     ['City', donation.city],
     ['Address', donation.address],
     ['PAN', donation.pan],
-    ['Show on wall', donation.isAnonymous ? 'No (anonymous)' : 'Yes'],
     ['Message', donation.message],
     ['Verified', donation.verifiedAt ? `${fmtDate(donation.verifiedAt, true)}${donation.verifiedBy ? ` by ${donation.verifiedBy}` : ''}` : null],
   ];
